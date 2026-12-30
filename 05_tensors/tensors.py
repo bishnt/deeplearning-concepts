@@ -1,9 +1,12 @@
 """Day 5: PyTorch tensors, on a taxi fare table of 3 days x 12 time slots."""
 import torch
 
-# illustrative fares (made up for this demo), one row per day, one column per time slot
-torch.manual_seed(5)
-fares = (torch.rand(3, 12) * 40 + 10).round(decimals=1)
+# one row per day, one column per time slot (the table from the video)
+fares = torch.tensor([
+    [12.5, 14.0, 15.2, 18.0, 22.1, 45.7, 11.4, 13.2, 16.5, 20.0, 25.4, 32.0],
+    [10.0, 11.5, 12.0, 14.2, 18.5, 19.0, 14.3, 15.0, 17.2, 21.0, 28.0, 44.3],
+    [15.0, 16.2, 33.8, 18.0, 20.5, 22.0, 16.2, 17.5, 19.0, 24.0, 31.0, 35.5],
+])
 
 print("tensor:", fares, sep="\n")
 print("shape:", tuple(fares.shape), "| dtype:", fares.dtype)
