@@ -46,7 +46,7 @@ def adam(lr, b1=0.9, b2=0.999, eps=1e-8):
 
 if __name__ == "__main__":
     for name, opt in [("SGD      lr 0.019", sgd(0.019)), ("momentum lr 0.015", momentum(0.015)),
-                      ("RMSProp  lr 0.03", rmsprop(0.03)), ("Adam     lr 0.3", adam(0.3))]:
+                      ("RMSProp  lr 0.02", rmsprop(0.02)), ("Adam     lr 0.3", adam(0.3))]:
         n = race(opt)
         print(f"{name}: {n} steps" if n else f"{name}: did not reach the target")
     print("In PyTorch: torch.optim.SGD(momentum=0.9), RMSprop, Adam, AdamW")
