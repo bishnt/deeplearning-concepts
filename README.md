@@ -1,6 +1,6 @@
 # Deep Learning Concepts
 
-PyTorch implementations for the series *Explaining Deep Learning Concepts* (Days 1 to 26 of 100).
+PyTorch implementations for the series *Explaining Deep Learning Concepts* (Days 1 to 27 of 100).
 
 | Day | Concept | Code |
 |-----|---------|------|
@@ -30,6 +30,7 @@ PyTorch implementations for the series *Explaining Deep Learning Concepts* (Days
 | 24 | ResNet and skip connections | [`24_resnet/resnet.py`](24_resnet/resnet.py) |
 | 25 | Project: CIFAR-10 end to end | [`25_cifar10/README.md`](25_cifar10/README.md) |
 | 26 | Efficient CNNs: depthwise separable, MobileNet, EfficientNet | [`26_efficient_cnns/README.md`](26_efficient_cnns/README.md) |
+| 27 | Transfer learning and fine-tuning | [`27_transfer_learning/README.md`](27_transfer_learning/README.md) |
 
 ## Run
 
@@ -41,4 +42,5 @@ python 01_perceptron/perceptron.py     # every .py file in the table runs the sa
 - Day 4 is a notebook (`pip install notebook`).
 - Days 8, 18 and 19 download MNIST; Days 21 and 25 download CIFAR-10.
 - Day 22 needs a photo (`python 22_inside_cnn/inside_cnn.py photo.jpg`) and downloads VGG16 weights (about 528 MB).
+- Day 27 downloads ResNet18 ImageNet weights and the ants and bees photos; see its README for the run order.
 - `common/toy.py` holds the small data sets shared by several days.
