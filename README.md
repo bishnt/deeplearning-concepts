@@ -1,6 +1,6 @@
 # Deep Learning Concepts
 
-PyTorch implementations for the series *Explaining Deep Learning Concepts* (Days 1 to 25 of 100).
+PyTorch implementations for the series *Explaining Deep Learning Concepts* (Days 1 to 26 of 100).
 
 | Day | Concept | Code |
 |-----|---------|------|
@@ -29,6 +29,7 @@ PyTorch implementations for the series *Explaining Deep Learning Concepts* (Days
 | 23 | How CNNs got deeper | [`23_deeper_cnns/deeper_cnns.py`](23_deeper_cnns/deeper_cnns.py) |
 | 24 | ResNet and skip connections | [`24_resnet/resnet.py`](24_resnet/resnet.py) |
 | 25 | Project: CIFAR-10 end to end | [`25_cifar10/README.md`](25_cifar10/README.md) |
+| 26 | Efficient CNNs: depthwise separable, MobileNet, EfficientNet | [`26_efficient_cnns/README.md`](26_efficient_cnns/README.md) |
 
 ## Run
 
